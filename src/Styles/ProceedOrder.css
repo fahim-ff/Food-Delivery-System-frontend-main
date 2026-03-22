@@ -1,0 +1,135 @@
+.proceed-order-container {
+    text-align: center;
+    padding: 0 20px 20px 20px;
+    max-width: 600px;
+    margin: 0 auto;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+.order-received-title {
+    color: green;
+    font-size: 48px;
+    font-weight: bold;
+    margin-bottom: 15px;
+    margin-top: 0;
+}
+
+.pickup-message {
+    color: red;
+    margin-bottom: 20px;
+    font-size: 18px;
+}
+
+.order-summary {
+    background-color: #f9f9f9;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    padding: 15px;
+    margin: 15px 0;
+    text-align: left;
+    flex: 1;
+    overflow-y: auto;
+    max-height: 200px;
+}
+
+.order-summary h3 {
+    color: green;
+    margin-bottom: 12px;
+    text-align: center;
+    font-size: 18px;
+}
+
+.order-items-list {
+    margin-bottom: 10px;
+}
+
+.order-item-line {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 8px 0;
+    border-bottom: 1px solid #e0e0e0;
+    font-size: 14px;
+}
+
+.order-item-line:last-of-type {
+    border-bottom: none;
+    padding-bottom: 8px;
+}
+
+.item-name {
+    font-weight: 500;
+    color: #333;
+    flex: 1;
+}
+
+.item-price {
+    color: #666;
+    font-size: 13px;
+    text-align: right;
+}
+
+.item-price strong {
+    color: #1dbd3b;
+    font-weight: bold;
+    margin-left: 5px;
+}
+
+.order-item-divider {
+    height: 2px;
+    background-color: #ddd;
+    margin: 8px 0;
+}
+
+.order-total-line {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 0;
+    font-weight: bold;
+    font-size: 16px;
+    color: green;
+}
+
+.total-label {
+    color: #333;
+}
+
+.total-price {
+    color: green;
+    font-size: 16px;
+}
+
+.no-items {
+    text-align: center;
+    color: #999;
+    padding: 20px;
+}
+
+.hero-btn {
+    margin: 15px auto 0 auto;
+    padding: 10px 25px;
+    background-color: #1dbd3b;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 14px;
+    transition: background-color 0.3s ease;
+    display: block;
+}
+
+.hero-btn:hover {
+    background-color: #00831a;
+}
+
+.hero-btn a {
+    text-decoration: none;
+    color: white;
+}
+
+.hero-btn a span {
+    display: block;
+}
